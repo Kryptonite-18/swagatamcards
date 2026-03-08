@@ -1,0 +1,16 @@
+{
+  "name": "swagatamcards-landing",
+  "version": "1.0.0",
+  "description": "Festive, animated landing page for Swagatam Cards – digital Indian invitation designs focused on WhatsApp lead generation.",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "landing-page",
+    "digital-invitations",
+    "indian-wedding",
+    "whatsapp-leads"
+  ],
+  "license": "MIT"
+}
+
